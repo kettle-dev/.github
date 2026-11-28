@@ -29,6 +29,8 @@ Support kettle-dev through [Open Collective][fund],
 |---------|-------------|----------|------------|---------|
 | [kettle-dev](https://github.com/kettle-dev/kettle-dev) | Development, release, changelog, documentation, and CI workflow tooling. | [![kettle-dev][kettle-dev-rank-img]][kettle-dev-rank] | [![CI Current][kettle-dev-ci-img]][kettle-dev-ci] | [Open Collective][fund] / [GitHub Sponsors][sponsor] / [Liberapay][liberapay] |
 | [kettle-family](https://github.com/kettle-dev/kettle-family) | Dependency-ordered family operations across related RubyGem repositories. | [![kettle-family][kettle-family-rank-img]][kettle-family-rank] | [![CI Current][kettle-family-ci-img]][kettle-family-ci] | [Open Collective][fund] / [GitHub Sponsors][sponsor] / [Liberapay][liberapay] |
+| [kettle-changelog](https://github.com/kettle-dev/kettle-changelog) | Release and maintain structured CHANGELOG.md files. | [![kettle-changelog][kettle-changelog-rank-img]][kettle-changelog-rank] | [![CI Current][kettle-changelog-ci-img]][kettle-changelog-ci] | [Open Collective][fund] / [GitHub Sponsors][sponsor] / [Liberapay][liberapay] |
+| [kettle-deps-floor](https://github.com/kettle-dev/kettle-deps-floor) | AST-based dependency floor management for Ruby gems. | [![kettle-deps-floor][kettle-deps-floor-rank-img]][kettle-deps-floor-rank] | [![CI Current][kettle-deps-floor-ci-img]][kettle-deps-floor-ci] | [Open Collective][fund] / [GitHub Sponsors][sponsor] / [Liberapay][liberapay] |
 | [kettle-test](https://github.com/kettle-dev/kettle-test) | RSpec test harness and helper bundle for Kettle-managed gems. | [![kettle-test][kettle-test-rank-img]][kettle-test-rank] | [![CI Current][kettle-test-ci-img]][kettle-test-ci] | [Open Collective][fund] / [GitHub Sponsors][sponsor] / [Liberapay][liberapay] |
 | [kettle-soup-cover](https://github.com/kettle-dev/kettle-soup-cover) | SimpleCov setup and coverage reporting for local runs and CI providers. | [![kettle-soup-cover][kettle-soup-cover-rank-img]][kettle-soup-cover-rank] | [![CI Current][kettle-soup-cover-ci-img]][kettle-soup-cover-ci] | [Open Collective][fund] / [GitHub Sponsors][sponsor] / [Liberapay][liberapay] |
 | [kettle-gha-pins](https://github.com/kettle-dev/kettle-gha-pins) | GitHub Actions SHA pin discovery, validation, and upgrade planning. | [![kettle-gha-pins][kettle-gha-pins-rank-img]][kettle-gha-pins-rank] | [![CI Current][kettle-gha-pins-ci-img]][kettle-gha-pins-ci] | [Open Collective][fund] / [GitHub Sponsors][sponsor] / [Liberapay][liberapay] |
@@ -36,8 +38,11 @@ Support kettle-dev through [Open Collective][fund],
 | [kettle-ndjson](https://github.com/kettle-dev/kettle-ndjson) | NDJSON event stream primitives for Kettle CLIs. | [![kettle-ndjson][kettle-ndjson-rank-img]][kettle-ndjson-rank] | [![CI Current][kettle-ndjson-ci-img]][kettle-ndjson-ci] | [Open Collective][fund] / [GitHub Sponsors][sponsor] / [Liberapay][liberapay] |
 | [kettle-drift](https://github.com/kettle-dev/kettle-drift) | Detect duplicated adjacent lines introduced by template drift. | [![kettle-drift][kettle-drift-rank-img]][kettle-drift-rank] | [![CI Current][kettle-drift-ci-img]][kettle-drift-ci] | [Open Collective][fund] / [GitHub Sponsors][sponsor] / [Liberapay][liberapay] |
 | [kettle-wash](https://github.com/kettle-dev/kettle-wash) | Constant unloading helpers for Ruby test and reload workflows. | [![kettle-wash][kettle-wash-rank-img]][kettle-wash-rank] | [![CI Current][kettle-wash-ci-img]][kettle-wash-ci] | [Open Collective][fund] / [GitHub Sponsors][sponsor] / [Liberapay][liberapay] |
+| [kettle-paths](https://github.com/kettle-dev/kettle-paths) | Filesystem path comparison by identity, not by spelling. | [![kettle-paths][kettle-paths-rank-img]][kettle-paths-rank] | [![CI Current][kettle-paths-ci-img]][kettle-paths-ci] | [Open Collective][fund] / [GitHub Sponsors][sponsor] / [Liberapay][liberapay] |
+| [kettle-sponsors](https://github.com/kettle-dev/kettle-sponsors) | Sponsor badges for kettle-jem managed projects. | [![kettle-sponsors][kettle-sponsors-rank-img]][kettle-sponsors-rank] | [![CI Current][kettle-sponsors-ci-img]][kettle-sponsors-ci] | [Open Collective][fund] / [GitHub Sponsors][sponsor] / [Liberapay][liberapay] |
 | [nomono](https://github.com/kettle-dev/nomono) | ENV-driven Gemfile macros for resolving local sibling gems. | [![nomono][nomono-rank-img]][nomono-rank] | [![CI Current][nomono-ci-img]][nomono-ci] | [Open Collective][fund] / [GitHub Sponsors][sponsor] / [Liberapay][liberapay] |
 | [token-resolver](https://github.com/kettle-dev/token-resolver) | PEG-based token parsing and replacement for template pipelines. | [![token-resolver][token-resolver-rank-img]][token-resolver-rank] | [![CI Current][token-resolver-ci-img]][token-resolver-ci] | [Open Collective][fund] / [GitHub Sponsors][sponsor] / [Liberapay][liberapay] |
+| [kettle-fwd](https://github.com/kettle-dev/kettle-fwd) | Placeholder gem for a future Kettle family component. | [![kettle-fwd][kettle-fwd-rank-img]][kettle-fwd-rank] | [![CI Current][kettle-fwd-ci-img]][kettle-fwd-ci] | [Open Collective][fund] / [GitHub Sponsors][sponsor] / [Liberapay][liberapay] |
 
 ## Related Project: StructuredMerge
 
@@ -61,6 +66,14 @@ the old `kettle-rb` organization now live in the
 [kettle-family-rank-img]: https://img.shields.io/gem/rd/kettle-family.svg
 [kettle-family-ci]: https://github.com/kettle-dev/kettle-family/actions/workflows/current.yml
 [kettle-family-ci-img]: https://github.com/kettle-dev/kettle-family/actions/workflows/current.yml/badge.svg?branch=main
+[kettle-changelog-rank]: https://bestgems.org/gems/kettle-changelog
+[kettle-changelog-rank-img]: https://img.shields.io/gem/rd/kettle-changelog.svg
+[kettle-changelog-ci]: https://github.com/kettle-dev/kettle-changelog/actions/workflows/current.yml
+[kettle-changelog-ci-img]: https://github.com/kettle-dev/kettle-changelog/actions/workflows/current.yml/badge.svg?branch=main
+[kettle-deps-floor-rank]: https://bestgems.org/gems/kettle-deps-floor
+[kettle-deps-floor-rank-img]: https://img.shields.io/gem/rd/kettle-deps-floor.svg
+[kettle-deps-floor-ci]: https://github.com/kettle-dev/kettle-deps-floor/actions/workflows/current.yml
+[kettle-deps-floor-ci-img]: https://github.com/kettle-dev/kettle-deps-floor/actions/workflows/current.yml/badge.svg?branch=main
 [kettle-test-rank]: https://bestgems.org/gems/kettle-test
 [kettle-test-rank-img]: https://img.shields.io/gem/rd/kettle-test.svg
 [kettle-test-ci]: https://github.com/kettle-dev/kettle-test/actions/workflows/current.yml
@@ -89,6 +102,14 @@ the old `kettle-rb` organization now live in the
 [kettle-wash-rank-img]: https://img.shields.io/gem/rd/kettle-wash.svg
 [kettle-wash-ci]: https://github.com/kettle-dev/kettle-wash/actions/workflows/current.yml
 [kettle-wash-ci-img]: https://github.com/kettle-dev/kettle-wash/actions/workflows/current.yml/badge.svg?branch=main
+[kettle-paths-rank]: https://bestgems.org/gems/kettle-paths
+[kettle-paths-rank-img]: https://img.shields.io/gem/rd/kettle-paths.svg
+[kettle-paths-ci]: https://github.com/kettle-dev/kettle-paths/actions/workflows/current.yml
+[kettle-paths-ci-img]: https://github.com/kettle-dev/kettle-paths/actions/workflows/current.yml/badge.svg?branch=main
+[kettle-sponsors-rank]: https://bestgems.org/gems/kettle-sponsors
+[kettle-sponsors-rank-img]: https://img.shields.io/gem/rd/kettle-sponsors.svg
+[kettle-sponsors-ci]: https://github.com/kettle-dev/kettle-sponsors/actions/workflows/current.yml
+[kettle-sponsors-ci-img]: https://github.com/kettle-dev/kettle-sponsors/actions/workflows/current.yml/badge.svg?branch=main
 [nomono-rank]: https://bestgems.org/gems/nomono
 [nomono-rank-img]: https://img.shields.io/gem/rd/nomono.svg
 [nomono-ci]: https://github.com/kettle-dev/nomono/actions/workflows/current.yml
@@ -97,3 +118,7 @@ the old `kettle-rb` organization now live in the
 [token-resolver-rank-img]: https://img.shields.io/gem/rd/token-resolver.svg
 [token-resolver-ci]: https://github.com/kettle-dev/token-resolver/actions/workflows/current.yml
 [token-resolver-ci-img]: https://github.com/kettle-dev/token-resolver/actions/workflows/current.yml/badge.svg?branch=main
+[kettle-fwd-rank]: https://bestgems.org/gems/kettle-fwd
+[kettle-fwd-rank-img]: https://img.shields.io/gem/rd/kettle-fwd.svg
+[kettle-fwd-ci]: https://github.com/kettle-dev/kettle-fwd/actions/workflows/current.yml
+[kettle-fwd-ci-img]: https://github.com/kettle-dev/kettle-fwd/actions/workflows/current.yml/badge.svg?branch=main
