@@ -1,0 +1,78 @@
+family:
+  name: kettle-dev
+  mode: sibling_repos
+
+template:
+  local_env:
+    STRUCTUREDMERGE_DEV: "{{config_root}}/../structuredmerge/ruby/gems"
+    STRUCTUREDMERGE_CORE_DEV: "{{config_root}}/../structuredmerge/structuredmerge"
+    KETTLE_DEV_DEV: "{{config_root}}"
+
+members:
+  roots:
+    - kettle-sponsors
+    - kettle-paths
+    - kettle-rb
+    - kettle-ndjson
+    - kettle-gha-pins
+    - kettle-test
+    - kettle-dev
+    - kettle-deps-floor
+    - kettle-drift
+    - kettle-family
+    - kettle-changelog
+    - kettle-soup-cover
+    - kettle-wash
+    - nomono
+    - token-resolver
+    - kettle-fwd
+  order:
+    mode: dependency
+    hints:
+      - kettle-sponsors
+      - kettle-paths
+      - kettle-rb
+      - kettle-ndjson
+      - kettle-gha-pins
+      - kettle-test
+      - kettle-dev
+      - kettle-deps-floor
+      - kettle-drift
+      - kettle-family
+      - kettle-changelog
+      - kettle-soup-cover
+      - kettle-wash
+      - nomono
+      - token-resolver
+      - kettle-fwd
+
+pre_release:
+  image_url_skip_patterns:
+    - https://img.shields.io/*
+
+release:
+  graph_contract: registry_only
+  waves:
+    # Wave 1: no runtime deps on family members
+    - [
+        kettle-sponsors,
+        kettle-paths,
+        kettle-rb,
+        kettle-ndjson,
+        kettle-drift,
+        kettle-wash,
+        nomono,
+        token-resolver,
+        kettle-fwd,
+      ]
+    # Wave 2: runtime deps satisfied by wave 1
+    #   kettle-gha-pins -> kettle-ndjson
+    #   kettle-test -> kettle-ndjson
+    #   kettle-soup-cover -> kettle-wash
+    - [kettle-gha-pins, kettle-test, kettle-soup-cover]
+    # Waves 3-6 are forced singletons by the runtime chain:
+    #   kettle-dev -> kettle-changelog -> kettle-deps-floor -> kettle-family
+    - [kettle-dev]
+    - [kettle-changelog]
+    - [kettle-deps-floor]
+    - [kettle-family]
