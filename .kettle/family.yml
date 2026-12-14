@@ -1,6 +1,7 @@
 family:
   name: kettle-dev
   mode: sibling_repos
+  local_path_env: KETTLE_DEV_DEV
 
 template:
   local_env:
