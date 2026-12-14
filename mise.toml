@@ -5,7 +5,6 @@
 
 [env]
 KJ_RUBYFORUM_FAMILY_TAG = "kettle-dev"
-# Shared development environment for rubocop-lts.
 # Local overrides belong in .env.local (loaded via dotenvy through mise).
 FORGE_ORG = "kettle-dev"
 KJ_GH_USER = "pboling"
@@ -31,6 +30,7 @@ KJ_AUTHOR_GIVEN_NAMES = "Peter H."
 KJ_AUTHOR_FAMILY_NAMES = "Boling"
 FUNDING_ORG = "kettle-dev"
 OPENCOLLECTIVE_HANDLE = "kettle-dev"
+KJ_FUNDING_CLOUDROOM_REFERRAL = "https://go.cloudroom.dev/u9f53f181a"
 KETTLE_DEV_DEV = "{{config_root}}"
 VENDOR_GEM_DIR = "{{config_root}}/vendor"
 VENDORED_GEMS = ""
