@@ -61,6 +61,11 @@ description = "Sync canonical family-root tooling from the org .github checkout;
 raw = true
 run = "bundle exec kettle-family sync-root"
 
+[mise-tasks]
+description = "Refresh this managed task file from the installed kettle-family (run after upgrades)"
+raw = true
+run = "bundle exec kettle-family mise-tasks"
+
 [clone]
 description = "Clone missing family repositories; pass --from-org --interactive after -- for org discovery"
 raw = true
